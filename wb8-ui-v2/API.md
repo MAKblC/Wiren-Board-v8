@@ -1,10 +1,16 @@
 # Интерфейс v2
 
 scp .\wb8-ui-v2\templates\index.html root@192.168.1.100:/mnt/data/hydroponics/templates/
+
 scp .\wb8-ui-v2\static\style.css root@192.168.1.100:/mnt/data/hydroponics/static/
+
 scp .\wb8-ui-v2\static\script.js root@192.168.1.100:/mnt/data/hydroponics/static/
 
+
+
 scp -r .\wb8-ui-v2\templates .\wb8-ui-v2\static root@192.168.1.100:/mnt/data/hydroponics/
+
+
 
 ssh root@192.168.1.100 "systemctl restart hydroponics"
 
