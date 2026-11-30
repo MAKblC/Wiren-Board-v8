@@ -1,18 +1,17 @@
 # Интерфейс v2
 
-scp .\wb8-ui-v2\templates\index.html root@192.168.1.100:/mnt/data/hydroponics/templates/
+`scp .\wb8-ui-v2\templates\index.html root@192.168.1.100:/mnt/data/hydroponics/templates/`
 
-scp .\wb8-ui-v2\static\style.css root@192.168.1.100:/mnt/data/hydroponics/static/
+`scp .\wb8-ui-v2\static\style.css root@192.168.1.100:/mnt/data/hydroponics/static/`
 
-scp .\wb8-ui-v2\static\script.js root@192.168.1.100:/mnt/data/hydroponics/static/
-
-
-
-scp -r .\wb8-ui-v2\templates .\wb8-ui-v2\static root@192.168.1.100:/mnt/data/hydroponics/
+`scp .\wb8-ui-v2\static\script.js root@192.168.1.100:/mnt/data/hydroponics/static/`
 
 
 
-ssh root@192.168.1.100 "systemctl restart hydroponics"
+`scp -r .\wb8-ui-v2\templates .\wb8-ui-v2\static root@192.168.1.100:/mnt/data/hydroponics/`
+
+
+`ssh root@192.168.1.100 "systemctl restart hydroponics"`
 
 Заменить templates/index.html, static/style.css, static/script.js. Можно открыть HTML прямо в браузере и нажать «Запустить локальную демонстрацию». Демонстрация не подключена к оборудованию; таймеры работают только пока открыта страница, журнал в localStorage (до 2000 записей), CSV доступен, XLSX требует серверного экспортёра. Часовой пояс демонстрации Europe/Moscow, 3 яруса и имя разработчика — примеры. Дозаторы в проверке намеренно заблокированы до реализации ограниченных импульсов на сервере. Старый API v1 доступен только на чтение; новые команды не отправляются ему.
 
