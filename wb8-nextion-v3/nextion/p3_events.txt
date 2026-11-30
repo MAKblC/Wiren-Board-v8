@@ -1,0 +1,93 @@
+// Page Postinitialize:
+nAlive3.val=4
+nOp.val=0
+bkcmd=0
+// Timer tm0, 1000 ms, event:
+if(nAlive3.val<5)
+{
+  nAlive3.val+=1
+}
+if(nAlive3.val>=4)
+{
+  tLink.txt="OFFLINE"
+}else
+{
+  tLink.txt="ONLINE"
+}
+if(nResult3.val==1)
+{
+  tLink.txt="REJECTED"
+}
+printh A5 5A 03
+if(nOp.val==0)
+{
+  printh 00
+}
+if(nOp.val==1)
+{
+  printh 01
+}
+if(nOp.val==2)
+{
+  printh 02
+}
+if(nOp.val==3)
+{
+  printh 03
+}
+if(nOp.val==4)
+{
+  printh 04
+}
+if(nOp.val==5)
+{
+  printh 05
+}
+if(nOp.val==10)
+{
+  printh 0A
+}
+if(nOp.val==11)
+{
+  printh 0B
+}
+if(nOp.val==12)
+{
+  printh 0C
+}
+if(nOp.val==13)
+{
+  printh 0D
+}
+if(nOp.val==14)
+{
+  printh 0E
+}
+if(nOp.val==15)
+{
+  printh 0F
+}
+print nA.val
+print nB.val
+nSum.val=nA.val+nB.val
+nSum.val+=nOp.val
+nSum.val+=3
+print nSum.val
+printh FF FF FF
+nOp.val=0
+// Touch Release events (each block belongs to named component):
+// bHome
+if(nOp.val==0)
+{
+  page p0
+}
+// bBack
+if(nOp.val==0)
+{
+  page p2
+}
+// bNext
+if(nOp.val==0)
+{
+  page p3
+}

@@ -1,0 +1,14 @@
+test_checksum (test_core.Tests.test_checksum) ... ok
+test_culture (test_core.Tests.test_culture) ... ok
+test_dose_block (test_core.Tests.test_dose_block) ... ok
+test_mix_equal (test_core.Tests.test_mix_equal) ... ok
+test_parser (test_core.Tests.test_parser) ... ok
+test_persistence (test_core.Tests.test_persistence) ... ok
+test_physical_mock (test_core.Tests.test_physical_mock) ... ok
+test_sync (test_core.Tests.test_sync) ... ok
+test_water (test_core.Tests.test_water) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.027s
+
+OK

@@ -1,0 +1,13 @@
+[Unit]
+Description=Hydroponics v3 with Nextion
+After=network.target mosquitto.service
+[Service]
+User=hydroponics
+WorkingDirectory=/mnt/data/hydroponics-v3
+Environment=HYDRO_DB=/mnt/data/hydroponics-v3-state/state.sqlite3
+ExecStart=/usr/bin/python3 /mnt/data/hydroponics-v3/app.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target

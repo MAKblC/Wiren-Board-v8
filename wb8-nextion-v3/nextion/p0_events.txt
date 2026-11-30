@@ -1,0 +1,177 @@
+// Page Postinitialize:
+nAlive0.val=4
+nOp.val=0
+bkcmd=0
+// Timer tm0, 1000 ms, event:
+if(nAlive0.val<5)
+{
+  nAlive0.val+=1
+}
+if(nAlive0.val>=4)
+{
+  tLink.txt="OFFLINE"
+}else
+{
+  tLink.txt="ONLINE"
+}
+if(nResult0.val==1)
+{
+  tLink.txt="REJECTED"
+}
+printh A5 5A 00
+if(nOp.val==0)
+{
+  printh 00
+}
+if(nOp.val==1)
+{
+  printh 01
+}
+if(nOp.val==2)
+{
+  printh 02
+}
+if(nOp.val==3)
+{
+  printh 03
+}
+if(nOp.val==4)
+{
+  printh 04
+}
+if(nOp.val==5)
+{
+  printh 05
+}
+if(nOp.val==10)
+{
+  printh 0A
+}
+if(nOp.val==11)
+{
+  printh 0B
+}
+if(nOp.val==12)
+{
+  printh 0C
+}
+if(nOp.val==13)
+{
+  printh 0D
+}
+if(nOp.val==14)
+{
+  printh 0E
+}
+if(nOp.val==15)
+{
+  printh 0F
+}
+print nA.val
+print nB.val
+nSum.val=nA.val+nB.val
+nSum.val+=nOp.val
+nSum.val+=0
+print nSum.val
+printh FF FF FF
+nOp.val=0
+// Touch Release events (each block belongs to named component):
+// bR0
+if(nAlive0.val<4&&nOp.val==0&&r0.val<2)
+{
+  nA.val=0
+  nB.val=1-r0.val
+  nOp.val=1
+}
+// bR1
+if(nAlive0.val<4&&nOp.val==0&&r1.val<2)
+{
+  nA.val=1
+  nB.val=1-r1.val
+  nOp.val=1
+}
+// bR2
+if(nAlive0.val<4&&nOp.val==0&&r2.val<2)
+{
+  nA.val=2
+  nB.val=1-r2.val
+  nOp.val=1
+}
+// bR3
+if(nAlive0.val<4&&nOp.val==0&&r3.val<2)
+{
+  nA.val=3
+  nB.val=1-r3.val
+  nOp.val=1
+}
+// bR4
+if(nAlive0.val<4&&nOp.val==0&&r4.val<2)
+{
+  nA.val=4
+  nB.val=1-r4.val
+  nOp.val=1
+}
+// bR5
+if(nAlive0.val<4&&nOp.val==0&&r5.val<2)
+{
+  nA.val=5
+  nB.val=1-r5.val
+  nOp.val=1
+}
+// bR6
+if(nAlive0.val<4&&nOp.val==0&&r6.val<2)
+{
+  nA.val=6
+  nB.val=1-r6.val
+  nOp.val=1
+}
+// bR7
+if(nAlive0.val<4&&nOp.val==0&&r7.val<2)
+{
+  nA.val=7
+  nB.val=1-r7.val
+  nOp.val=1
+}
+// bR8
+if(nAlive0.val<4&&nOp.val==0&&r8.val<2)
+{
+  nA.val=8
+  nB.val=1-r8.val
+  nOp.val=1
+}
+// bR9
+if(nAlive0.val<4&&nOp.val==0&&r9.val<2)
+{
+  nA.val=9
+  nB.val=1-r9.val
+  nOp.val=1
+}
+// bR10
+if(nAlive0.val<4&&nOp.val==0&&r10.val<2)
+{
+  nA.val=10
+  nB.val=1-r10.val
+  nOp.val=1
+}
+// bR11
+if(nAlive0.val<4&&nOp.val==0&&r11.val<2)
+{
+  nA.val=11
+  nB.val=1-r11.val
+  nOp.val=1
+}
+// bHome
+if(nOp.val==0)
+{
+  page p0
+}
+// bBack
+if(nOp.val==0)
+{
+  page p0
+}
+// bNext
+if(nOp.val==0)
+{
+  page p1
+}
