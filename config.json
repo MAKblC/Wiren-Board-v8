@@ -1,0 +1,23 @@
+{
+  "simulation": true,
+  "allow_hardware_control": false,
+  "host": "127.0.0.1",
+  "port": 8080,
+  "mqtt_host": "127.0.0.1",
+  "mqtt_port": 1883,
+  "sensor_timeout_seconds": 60,
+  "sensors": {
+    "temperature": "/devices/wb-msw-v3_21/controls/Temperature",
+    "humidity": "/devices/wb-msw-v3_21/controls/Humidity",
+    "water_temperature": null,
+    "ph": null,
+    "ec": null,
+    "water_level": null
+  },
+  "actuators": {
+    "pump": "/devices/wb-mr6c_10/controls/K1",
+    "light": "/devices/wb-mr6c_10/controls/K2",
+    "fan": "/devices/wb-mr6c_10/controls/K3",
+    "aerator": "/devices/wb-mr6c_10/controls/K4"
+  }
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=Hydroponics Web Server
+After=network.target mosquitto.service
+Wants=mosquitto.service
+[Service]
+Type=simple
+User=hydroponics
+WorkingDirectory=/mnt/data/hydroponics
+ExecStart=/usr/bin/python3 /mnt/data/hydroponics/app.py
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target
