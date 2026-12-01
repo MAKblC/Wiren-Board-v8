@@ -1,0 +1,13 @@
+[Unit]
+Description=Hydroponics v2.5 autonomous automation
+After=network.target mosquitto.service
+[Service]
+User=hydroponics
+WorkingDirectory=/mnt/data/hydroponics-v25
+Environment=HYDRO_DB=/mnt/data/hydroponics-v25-state/state.sqlite3
+ExecStart=/usr/bin/python3 /mnt/data/hydroponics-v25/app.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target

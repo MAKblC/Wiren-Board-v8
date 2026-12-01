@@ -1,0 +1,17 @@
+test_day_and_persistence (test_core.Tests.test_day_and_persistence) ... ok
+test_day_midnight (test_core.Tests.test_day_midnight) ... ok
+test_drain_protection (test_core.Tests.test_drain_protection) ... ok
+test_invalid_limits (test_core.Tests.test_invalid_limits) ... ok
+test_mix_without_browser (test_core.Tests.test_mix_without_browser) ... ok
+test_physical_dose_blocked (test_core.Tests.test_physical_dose_blocked) ... ok
+test_physical_schedule_and_interlock (test_core.Tests.test_physical_schedule_and_interlock) ... ok
+test_schedule_midnight (test_core.Tests.test_schedule_midnight) ... ok
+test_stop (test_core.Tests.test_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.013s
+
+OK
+
+Python, JavaScript and Bash syntax: OK.
+Flask HTTP / physical WB8 / browser / real MQTT: not tested.
